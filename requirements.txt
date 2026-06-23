@@ -1,0 +1,13 @@
+transformers
+trl
+peft
+accelerate
+bitsandbytes
+datasets
+torch
+wikipedia-api
+trafilatura
+PyMuPDF
+beautifulsoup4
+requests
+tqdm

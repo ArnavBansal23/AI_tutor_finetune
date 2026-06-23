@@ -1,0 +1,11 @@
+01_raw/
+02_clean/
+03_chunks/
+04_dataset/
+05_model/
+venv/
+__pycache__/
+*.jsonl
+.gradio/
+scripts/chat.py
+eval_questions.txt

@@ -1,0 +1,115 @@
+id,pillar,title,url,type,license
+1,generative-ai,Attention Is All You Need,https://arxiv.org/pdf/1706.03762,pdf,arXiv
+2,agentic-systems,ReAct Reasoning and Acting,https://arxiv.org/pdf/2210.03629,pdf,arXiv
+100,agentic-systems,Context Engineering for Agents,https://www.promptingguide.ai/agents/context-engineering,html,prompting-guide
+10,machine-learning,Linear Models,https://scikit-learn.org/stable/modules/linear_model.html,html,BSD-3
+11,machine-learning,Linear and Quadratic Discriminant Analysis,https://scikit-learn.org/stable/modules/lda_qda.html,html,BSD-3
+12,machine-learning,Kernel ridge regression,https://scikit-learn.org/stable/modules/kernel_ridge.html,html,BSD-3
+13,machine-learning,Support Vector Machines,https://scikit-learn.org/stable/modules/svm.html,html,BSD-3
+14,machine-learning,Stochastic Gradient Descent,https://scikit-learn.org/stable/modules/sgd.html,html,BSD-3
+15,machine-learning,Nearest Neighbors,https://scikit-learn.org/stable/modules/neighbors.html,html,BSD-3
+16,machine-learning,Gaussian Processes,https://scikit-learn.org/stable/modules/gaussian_process.html,html,BSD-3
+17,machine-learning,Cross decomposition,https://scikit-learn.org/stable/modules/cross_decomposition.html,html,BSD-3
+18,machine-learning,Naive Bayes,https://scikit-learn.org/stable/modules/naive_bayes.html,html,BSD-3
+19,machine-learning,Decision Trees,https://scikit-learn.org/stable/modules/tree.html,html,BSD-3
+20,machine-learning,Ensembles: Gradient boosting random forests bagging voting stacking,https://scikit-learn.org/stable/modules/ensemble.html,html,BSD-3
+21,machine-learning,Multiclass and multioutput algorithms,https://scikit-learn.org/stable/modules/multiclass.html,html,BSD-3
+22,machine-learning,Feature selection,https://scikit-learn.org/stable/modules/feature_selection.html,html,BSD-3
+23,machine-learning,Semi-supervised learning,https://scikit-learn.org/stable/modules/semi_supervised.html,html,BSD-3
+24,machine-learning,Isotonic regression,https://scikit-learn.org/stable/modules/isotonic.html,html,BSD-3
+25,machine-learning,Probability calibration,https://scikit-learn.org/stable/modules/calibration.html,html,BSD-3
+26,machine-learning,Neural network models (supervised),https://scikit-learn.org/stable/modules/neural_networks_supervised.html,html,BSD-3
+27,machine-learning,Gaussian mixture models,https://scikit-learn.org/stable/modules/mixture.html,html,BSD-3
+28,machine-learning,Manifold learning,https://scikit-learn.org/stable/modules/manifold.html,html,BSD-3
+29,machine-learning,Clustering,https://scikit-learn.org/stable/modules/clustering.html,html,BSD-3
+30,machine-learning,Biclustering,https://scikit-learn.org/stable/modules/biclustering.html,html,BSD-3
+31,machine-learning,Decomposing signals in components (matrix factorization problems),https://scikit-learn.org/stable/modules/decomposition.html,html,BSD-3
+32,machine-learning,Covariance estimation,https://scikit-learn.org/stable/modules/covariance.html,html,BSD-3
+33,machine-learning,Novelty and Outlier Detection,https://scikit-learn.org/stable/modules/outlier_detection.html,html,BSD-3
+34,machine-learning,Density Estimation,https://scikit-learn.org/stable/modules/density.html,html,BSD-3
+35,machine-learning,Neural network models (unsupervised),https://scikit-learn.org/stable/modules/neural_networks_unsupervised.html,html,BSD-3
+36,machine-learning,Cross-validation: evaluating estimator performance,https://scikit-learn.org/stable/modules/cross_validation.html,html,BSD-3
+37,machine-learning,Tuning the hyper-parameters of an estimator,https://scikit-learn.org/stable/modules/grid_search.html,html,BSD-3
+38,machine-learning,Tuning the decision threshold for class prediction,https://scikit-learn.org/stable/modules/classification_threshold.html,html,BSD-3
+39,machine-learning,Metrics and scoring: quantifying the quality of predictions,https://scikit-learn.org/stable/modules/model_evaluation.html,html,BSD-3
+40,machine-learning,Validation curves: plotting scores to evaluate models,https://scikit-learn.org/stable/modules/learning_curve.html,html,BSD-3
+41,machine-learning,Partial Dependence and Individual Conditional Expectation plots,https://scikit-learn.org/stable/modules/partial_dependence.html,html,BSD-3
+42,machine-learning,Permutation feature importance,https://scikit-learn.org/stable/modules/permutation_importance.html,html,BSD-3
+43,machine-learning,Pipelines and composite estimators,https://scikit-learn.org/stable/modules/compose.html,html,BSD-3
+44,machine-learning,Feature extraction,https://scikit-learn.org/stable/modules/feature_extraction.html,html,BSD-3
+45,machine-learning,Preprocessing data,https://scikit-learn.org/stable/modules/preprocessing.html,html,BSD-3
+46,machine-learning,Imputation of missing values,https://scikit-learn.org/stable/modules/impute.html,html,BSD-3
+47,machine-learning,Unsupervised dimensionality reduction,https://scikit-learn.org/stable/modules/unsupervised_reduction.html,html,BSD-3
+48,machine-learning,Random Projection,https://scikit-learn.org/stable/modules/random_projection.html,html,BSD-3
+49,machine-learning,Kernel Approximation,https://scikit-learn.org/stable/modules/kernel_approximation.html,html,BSD-3
+50,machine-learning,Pairwise metrics Affinities and Kernels,https://scikit-learn.org/stable/modules/metrics.html,html,BSD-3
+51,machine-learning,Transforming the prediction target (y),https://scikit-learn.org/stable/modules/preprocessing_targets.html,html,BSD-3
+52,machine-learning,Pandas/Polars Output for Transformers with set_output API,https://scikit-learn.org/stable/modules/df_output_transform.html,html,BSD-3
+53,machine-learning,Array API support (experimental),https://scikit-learn.org/stable/modules/array_api.html,html,BSD-3
+50,machine-learning,Softmax Regression,https://d2l.ai/chapter_linear-classification/softmax-regression.html,html,d2l-CC-BY-SA
+51,machine-learning,The Image Classification Dataset,https://d2l.ai/chapter_linear-classification/image-classification-dataset.html,html,d2l-CC-BY-SA
+52,machine-learning,The Base Classification Model,https://d2l.ai/chapter_linear-classification/classification.html,html,d2l-CC-BY-SA
+53,machine-learning,Softmax Regression Implementation from Scratch,https://d2l.ai/chapter_linear-classification/softmax-regression-scratch.html,html,d2l-CC-BY-SA
+54,machine-learning,Concise Implementation of Softmax Regression,https://d2l.ai/chapter_linear-classification/softmax-regression-concise.html,html,d2l-CC-BY-SA
+55,machine-learning,Generalization in Classification,https://d2l.ai/chapter_linear-classification/generalization-classification.html,html,d2l-CC-BY-SA
+56,machine-learning,Environment and Distribution Shift,https://d2l.ai/chapter_linear-classification/environment-and-distribution-shift.html,html,d2l-CC-BY-SA
+110,agentic-systems,LangChain Overview,https://docs.langchain.com/oss/python/langchain/overview,html,LangChain-docs
+111,agentic-systems,LangGraph Overview,https://docs.langchain.com/oss/python/langgraph/overview,html,LangChain-docs
+112,agentic-systems,DeepAgents Overview,https://docs.langchain.com/oss/python/deepagents/overview,html,LangChain-docs
+60,generative-ai,Natural Language Processing and Large Language Models,https://huggingface.co/learn/llm-course/chapter1/2,html,HF-Apache2
+61,generative-ai,Transformers what can they do?,https://huggingface.co/learn/llm-course/chapter1/3,html,HF-Apache2
+62,generative-ai,How do Transformers work?,https://huggingface.co/learn/llm-course/chapter1/4,html,HF-Apache2
+63,generative-ai,How 🤗 Transformers solve tasks,https://huggingface.co/learn/llm-course/chapter1/5,html,HF-Apache2
+64,generative-ai,Transformer Architectures,https://huggingface.co/learn/llm-course/chapter1/6,html,HF-Apache2
+65,generative-ai,Quick quiz,https://huggingface.co/learn/llm-course/chapter1/7,html,HF-Apache2
+66,generative-ai,Inference with LLMs,https://huggingface.co/learn/llm-course/chapter1/8,html,HF-Apache2
+67,generative-ai,Bias and limitations,https://huggingface.co/learn/llm-course/chapter1/9,html,HF-Apache2
+68,generative-ai,Summary,https://huggingface.co/learn/llm-course/chapter1/10,html,HF-Apache2
+69,generative-ai,Certification exam,https://huggingface.co/learn/llm-course/chapter1/11,html,HF-Apache2
+120,generative-ai,Retrieval Augmented Generation,https://www.promptingguide.ai/techniques/rag,html,dair-ai-MIT
+121,generative-ai,Tree of Thoughts,https://www.promptingguide.ai/techniques/tot,html,dair-ai-MIT
+122,generative-ai,Reasoning LLMs Guide,https://www.promptingguide.ai/guides/reasoning-llms,html,dair-ai-MIT
+123,generative-ai,RAG Research Survey,https://www.promptingguide.ai/research/rag,html,dair-ai-MIT
+124,agentic-systems,Agents Introduction,https://www.promptingguide.ai/agents/introduction,html,dair-ai-MIT
+125,agentic-systems,Agent Components,https://www.promptingguide.ai/agents/components,html,dair-ai-MIT
+126,agentic-systems,AI Workflows vs AI Agents,https://www.promptingguide.ai/agents/ai-workflows-vs-ai-agents,html,dair-ai-MIT
+127,agentic-systems,Context Engineering Deep Dive,https://www.promptingguide.ai/agents/context-engineering-deep-dive,html,dair-ai-MIT
+128,agentic-systems,Function Calling,https://www.promptingguide.ai/agents/function-calling,html,dair-ai-MIT
+129,agentic-systems,Deep Agents,https://www.promptingguide.ai/agents/deep-agents,html,dair-ai-MIT
+130,agentic-systems,Automatic Reasoning and Tool-use,https://www.promptingguide.ai/techniques/art,html,dair-ai-MIT
+140,generative-ai,Zero-shot Prompting,https://www.promptingguide.ai/techniques/zeroshot,html,dair-ai-MIT
+141,generative-ai,Few-shot Prompting,https://www.promptingguide.ai/techniques/fewshot,html,dair-ai-MIT
+142,generative-ai,Chain-of-Thought,https://www.promptingguide.ai/techniques/cot,html,dair-ai-MIT
+143,generative-ai,Self-Consistency,https://www.promptingguide.ai/techniques/consistency,html,dair-ai-MIT
+144,generative-ai,Prompt Chaining,https://www.promptingguide.ai/techniques/prompt_chaining,html,dair-ai-MIT
+145,generative-ai,Basics of Prompting,https://www.promptingguide.ai/introduction/basics,html,dair-ai-MIT
+146,generative-ai,Prompt Elements,https://www.promptingguide.ai/introduction/elements,html,dair-ai-MIT
+147,generative-ai,LLM Settings,https://www.promptingguide.ai/introduction/settings,html,dair-ai-MIT
+70,generative-ai,Chat Templates,https://huggingface.co/learn/llm-course/chapter11/2,html,HF-Apache2
+71,generative-ai,Fine-Tuning with SFTTrainer,https://huggingface.co/learn/llm-course/chapter11/3,html,HF-Apache2
+72,generative-ai,LoRA (Low-Rank Adaptation),https://huggingface.co/learn/llm-course/chapter11/4,html,HF-Apache2
+73,generative-ai,Evaluation,https://huggingface.co/learn/llm-course/chapter11/5,html,HF-Apache2
+74,generative-ai,Conclusion,https://huggingface.co/learn/llm-course/chapter11/6,html,HF-Apache2
+75,generative-ai,Exam Time!,https://huggingface.co/learn/llm-course/chapter11/7,html,HF-Apache2
+80,generative-ai,Behind the pipeline,https://huggingface.co/learn/llm-course/chapter2/2,html,HF-Apache2
+81,generative-ai,Models,https://huggingface.co/learn/llm-course/chapter2/3,html,HF-Apache2
+82,generative-ai,Tokenizers,https://huggingface.co/learn/llm-course/chapter2/4,html,HF-Apache2
+83,generative-ai,Handling multiple sequences,https://huggingface.co/learn/llm-course/chapter2/5,html,HF-Apache2
+84,generative-ai,Putting it all together,https://huggingface.co/learn/llm-course/chapter2/6,html,HF-Apache2
+85,generative-ai,Basic usage completed!,https://huggingface.co/learn/llm-course/chapter2/7,html,HF-Apache2
+86,generative-ai,Optimized Inference Deployment,https://huggingface.co/learn/llm-course/chapter2/8,html,HF-Apache2
+87,generative-ai,End-of-chapter quiz,https://huggingface.co/learn/llm-course/chapter2/9,html,HF-Apache2
+160,agentic-systems,What is an Agent?,https://huggingface.co/learn/agents-course/unit1/what-are-agents,html,HF-Apache2
+161,agentic-systems,Quick Quiz 1,https://huggingface.co/learn/agents-course/unit1/quiz1,html,HF-Apache2
+162,agentic-systems,What are LLMs?,https://huggingface.co/learn/agents-course/unit1/what-are-llms,html,HF-Apache2
+163,agentic-systems,Messages and Special Tokens,https://huggingface.co/learn/agents-course/unit1/messages-and-special-tokens,html,HF-Apache2
+164,agentic-systems,What are Tools?,https://huggingface.co/learn/agents-course/unit1/tools,html,HF-Apache2
+165,agentic-systems,Quick Quiz 2,https://huggingface.co/learn/agents-course/unit1/quiz2,html,HF-Apache2
+166,agentic-systems,Understanding AI Agents through the Thought-Action-Observation Cycle,https://huggingface.co/learn/agents-course/unit1/agent-steps-and-structure,html,HF-Apache2
+167,agentic-systems,Thought Internal Reasoning and the Re-Act Approach,https://huggingface.co/learn/agents-course/unit1/thoughts,html,HF-Apache2
+168,agentic-systems,Actions Enabling the Agent to Engage with Its Environment,https://huggingface.co/learn/agents-course/unit1/actions,html,HF-Apache2
+169,agentic-systems,Observe Integrating Feedback to Reflect and Adapt,https://huggingface.co/learn/agents-course/unit1/observations,html,HF-Apache2
+170,agentic-systems,Dummy Agent Library,https://huggingface.co/learn/agents-course/unit1/dummy-agent-library,html,HF-Apache2
+171,agentic-systems,Let’s Create Our First Agent Using smolagents,https://huggingface.co/learn/agents-course/unit1/tutorial,html,HF-Apache2
+172,agentic-systems,Unit 1 Final Quiz,https://huggingface.co/learn/agents-course/unit1/final-quiz,html,HF-Apache2
+173,agentic-systems,Conclusion,https://huggingface.co/learn/agents-course/unit1/conclusion,html,HF-Apache2
