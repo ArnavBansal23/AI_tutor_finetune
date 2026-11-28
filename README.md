@@ -4,14 +4,14 @@ An end-to-end pipeline for curating a domain-specific dataset and fine-tuning a 
 
 ## Overview
 
-This project builds a small instruction-tuned language model (`Qwen2.5-3B-Instruct`) specialized as an AI tutor, using a synthetic Q&A dataset generated from curated web sources and Wikipedia, distilled through a larger teacher LLM (`Gemma 4 27B`).
+This project builds a small instruction-tuned language model (`Qwen2.5-3B-Instruct`) specialized as an AI tutor, using a synthetic Q&A dataset generated from curated web sources and Wikipedia, distilled through a larger teacher LLM (`Gemma 4 26B`).
 
 ```
 Web sources + Wikipedia
         ↓
    Clean & chunk text
         ↓
-Generate Q&A pairs (teacher LLM: Gemma 4 27B)
+Generate Q&A pairs (teacher LLM: Gemma 4 26B)
         ↓
    Filter, dedup, format (ChatML)
         ↓
